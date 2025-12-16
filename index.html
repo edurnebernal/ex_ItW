@@ -103,7 +103,6 @@
 
   <div id="instruction-screen" style="color: white; text-align: center; padding: 40px; max-width: 70%; margin: auto;">
   <h2>Instructions: Please, press F11 to allow full screen mode.</h2>
-  <p style="color: red;">WARNING: Do not use Firefox explorer.</p>
   <p><strong>Goal:</strong> You will be shown pairs of images depicting an emitter object.</p>
   <p>Your task is to select the image in which <strong>the object emits more light.</strong> For example, in this photo, the lightbulb on the left emits more light. In other words, the light bulb on the left has a higher wattage.</p>
   <img src="instructions_lamp_intensity.png" alt="Brightness Examples" style="max-width: 40%; height: auto; margin-top: 20px;">
@@ -331,7 +330,7 @@
   <script>
 
     let currentSelection = null;
-    let stimuli = [`105`, `107`, `109`, `110`, `115`, `116`, `117`, `119`, `120`, `122`];
+    let stimuli = [`105`, `107`, `110`, `111`, `113`, `115`, `116`, `119`, `120`, `122`];
     
     // Create all posible pairs of stimuli without repetition
     let pairs = [];
